@@ -1,0 +1,813 @@
+[
+  {
+    "id": "elyssia-abyssal",
+    "name": "Elyssia (Abyssal)",
+    "alias": "Abyssal Elyssia",
+    "rarity": "Secret",
+    "update": "Update 21.5",
+    "damageType": "True",
+    "element": "Dark",
+    "placementType": "Hybrid",
+    "hitsSoaring": true,
+    "roles": ["DPS", "Boss Killer"],
+    "tags": ["Abyssal", "Dark", "True", "Hybrid", "Meta"],
+    "isSummon": false,
+    "baseDamage": 148500,
+    "baseSpa": 5.8,
+    "baseRange": 46,
+    "placementLimit": 3,
+    "upgradeCost": 112500,
+    "baseCritChance": 0.1,
+    "critMultiplier": 1.6,
+    "fixedSpa": false,
+    "rampUpSec": 25,
+    "rampMaxMultiplier": 1.35,
+    "uniqueHiddenDmgBonus": 0.15,
+    "dot": {
+      "type": "BlackFlames",
+      "multiplier": 0.45,
+      "durationSec": 8,
+      "stacks": false,
+      "maxStacks": 1
+    },
+    "passiveSummary": "Игнорирует резисты за счёт True-урона и разгоняет Abyssal Marks до +35% DMG за 25 сек. Бьёт наземных и летающих целей.",
+    "hiddenMechanics": [
+      "Скрытый скейл Unique: +15% к множителю взрыва Abyssal Marks при 1 копии на поле.",
+      "Hybrid-постановка позволяет ставить на возвышенности без потери радиуса.",
+      "True-урон не режется щитами в поздних волнах Башни и Порталов."
+    ],
+    "weaknesses": [
+      "Высокая стоимость фуллапа ($112.5k) — требует ранний фарм или Idol.",
+      "Не получает баффы Commander/Elfy (только Griffith +100% All и Idol)."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "must_unique",
+      "reason": "Лимит 3 -> 1 с x4 DMG, -10% SPA и скрытым +15% скейлом даёт прирост ~+70% чистого DPS на слот и экономит $225k."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 3,
+      "lastVerifiedAt": "2026-12-05T18:30:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "dQw4w9WgXcQ",
+        "title": "Elyssia (Abyssal) Raw Showcase & Unique Math Test — Update 21.5",
+        "channel": "AA Meta Lab",
+        "timestamp": "03:42",
+        "timestampSeconds": 222,
+        "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=222s",
+        "claim": "Base max upgrade: 148,500 DMG, 5.8 SPA, 46 Range, cap 3 (без баффов, lvl 100).",
+        "conditions": "Max upgrade, No Trait, No Buffs, No Relics, Lvl 100",
+        "publishedAt": "2026-12-04T14:00:00Z",
+        "confidence": 0.96
+      },
+      {
+        "videoId": "9bZkp7q19f0",
+        "title": "6-Account Party Test: Elyssia Abyssal vs Update 21.5 Tournament Boss",
+        "channel": "Tower Runners AA",
+        "timestamp": "07:15",
+        "timestampSeconds": 435,
+        "url": "https://www.youtube.com/watch?v=9bZkp7q19f0&t=435s",
+        "claim": "Подтверждён скрытый +15% скейл пассивки при Unique и работа по Soaring.",
+        "conditions": "Unique Trait, Griffith + Idol, Tournament Stage",
+        "publishedAt": "2026-12-05T18:00:00Z",
+        "confidence": 0.92
+      }
+    ]
+  },
+  {
+    "id": "sky-god-enel",
+    "name": "Sky God (Rumble / Enel)",
+    "alias": "Enel",
+    "rarity": "Secret",
+    "update": "Update 20",
+    "damageType": "Magic",
+    "element": "Storm",
+    "placementType": "Hill",
+    "hitsSoaring": true,
+    "roles": ["DPS", "Boss Killer"],
+    "tags": ["Storm", "Magic", "Hill", "Lightning"],
+    "isSummon": false,
+    "baseDamage": 118000,
+    "baseSpa": 5.4,
+    "baseRange": 54,
+    "placementLimit": 3,
+    "upgradeCost": 94000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Мгновенный Magic/Storm урон по огромному радиусу с Hill, получает синергии от Storm-меты и полное масштабирование от Elfy + 6x Chuuni.",
+    "hiddenMechanics": [
+      "Анимация молнии не теряет кадры при Pucci (-50% SPA), DPS масштабируется линейно.",
+      "Огромный базовый радиус 54 перекрывает почти всю карту на Hill-слоте."
+    ],
+    "weaknesses": [
+      "Нет встроенного DoT и контроля — зависит от Magic-баффов команды (Elfy + Chuuni)."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "must_unique",
+      "reason": "Кап 3 -> 1 с x4 DMG и 0.9x SPA даёт +48% суммарного DPS на аккаунт при втрое меньшей цене."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-12-02T11:20:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "kJQP7kiw5Fk",
+        "title": "Sky God (Enel) Storm Meta Re-Test After Update 21.5 Teaser",
+        "channel": "AA Meta Lab",
+        "timestamp": "02:18",
+        "timestampSeconds": 138,
+        "url": "https://www.youtube.com/watch?v=kJQP7kiw5Fk&t=138s",
+        "claim": "118,000 DMG, 5.4 SPA, 54 Range, Hill, Soaring confirmed.",
+        "conditions": "Max upgrade, No Trait, No Buffs, Lvl 100",
+        "publishedAt": "2026-12-01T16:10:00Z",
+        "confidence": 0.94
+      }
+    ]
+  },
+  {
+    "id": "misty-muichiro",
+    "name": "Misty (Haze / Muichiro)",
+    "alias": "Muichiro",
+    "rarity": "Mythic",
+    "update": "Update 21",
+    "damageType": "Physical",
+    "element": "Physical",
+    "placementType": "Ground",
+    "hitsSoaring": false,
+    "roles": ["DPS", "Wave Skipper"],
+    "tags": ["Physical", "Bleed", "FastSPA"],
+    "isSummon": false,
+    "baseDamage": 64500,
+    "baseSpa": 3.6,
+    "baseRange": 34,
+    "placementLimit": 4,
+    "upgradeCost": 68000,
+    "baseCritChance": 0.15,
+    "critMultiplier": 1.65,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "Bleed",
+      "multiplier": 0.35,
+      "durationSec": 6,
+      "stacks": true,
+      "maxStacks": 3
+    },
+    "passiveSummary": "Быстрый Physical-удар с коротким Bleed (6 сек), отлично разгоняется от Commander + Switchblade + Bloodcry + Nezuko/Marco.",
+    "hiddenMechanics": [
+      "Быстрый тик 3.6 SPA и ранний выход в апы делают его сильным Wave Skipper на быстрых волнах.",
+      "Bleed 35% перенимает x5 от Bloodcry и копируется Nezuko в Burn под бафф Marco (+300%)."
+    ],
+    "weaknesses": [
+      "НЕ бьёт Soaring-врагов — в соло/дуо обязателен анти-эйр напарник.",
+      "На 4 постановках Unique даёт всего +11% чистого DPS по сравнению с 4x None (и проигрывает 4x Golden/Divine)."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "situational",
+      "reason": "Кап 4 -> 1: Unique (x4.44 DPS) почти равен 4 копиям с Divine/Celestial (~x5.3–5.6 DPS). Крутить только ради экономии денег."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-12-03T09:15:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "3JZ_D3ELwOQ",
+        "title": "Misty (Muichiro) Bleed + Nezuko + Bloodcry Full Breakdown",
+        "channel": "Slayer Stats AA",
+        "timestamp": "04:50",
+        "timestampSeconds": 290,
+        "url": "https://www.youtube.com/watch?v=3JZ_D3ELwOQ&t=290s",
+        "claim": "64,500 DMG, 3.6 SPA, 34 Range, cap 4, Bleed 35% over 6s.",
+        "conditions": "Max upgrade, No Trait, No Buffs",
+        "publishedAt": "2026-12-02T20:00:00Z",
+        "confidence": 0.91
+      }
+    ]
+  },
+  {
+    "id": "explosion-mage-megumin",
+    "name": "Explosion Mage (Megumin)",
+    "alias": "Megumin",
+    "rarity": "Secret",
+    "update": "Update 20.4",
+    "damageType": "Magic",
+    "element": "Fire",
+    "placementType": "Ground",
+    "hitsSoaring": true,
+    "roles": ["Boss Killer", "DPS"],
+    "tags": ["Fire", "Burn", "FixedSPA", "Nuke"],
+    "isSummon": false,
+    "baseDamage": 495000,
+    "baseSpa": 14.0,
+    "baseRange": 52,
+    "placementLimit": 1,
+    "upgradeCost": 88000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": true,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "Burn",
+      "multiplier": 0.6,
+      "durationSec": 10,
+      "stacks": false,
+      "maxStacks": 1
+    },
+    "passiveSummary": "Огромный Magic/Fire нюк по всей области с фиксированным кулдауном (fixedSpa: true) и мощным Burn 60% на 10 сек.",
+    "hiddenMechanics": [
+      "Флаг fixedSpa: true — SPA не уменьшается от Unique/Divine/Celestial (всегда 14.0 сек).",
+      "Постановка уже равна 1, поэтому Unique даёт чистый 4x урон без потери копий!"
+    ],
+    "weaknesses": [
+      "Огромный SPA (14 сек) — пропускает быстрых врагов на волнах без замедления (Snow Reaper).",
+      "Отсутствие мульти-хита делает её слабой против щитов на количество ударов."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "must_unique",
+      "reason": "Базовый лимит = 1. Даже без бонуса к SPA (fixedSpa: true) Unique даёт чистый x4.0 ко всему урону и Burn."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-11-29T15:00:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "fJ9rUzIMcZQ",
+        "title": "Explosion Mage Fixed SPA Proof & Marco +300% Burn Test",
+        "channel": "AA Meta Lab",
+        "timestamp": "01:55",
+        "timestampSeconds": 115,
+        "url": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ&t=115s",
+        "claim": "495,000 DMG, 14.0 Fixed SPA (Unique не снижает SPA), cap 1, Burn 60%/10s.",
+        "conditions": "Max upgrade, tested None vs Unique side by side",
+        "publishedAt": "2026-11-28T19:00:00Z",
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "id": "shadow-sorcerer-megumi",
+    "name": "Shadow Sorcerer (Megumi)",
+    "alias": "Megumi",
+    "rarity": "Mythic",
+    "update": "Update 21",
+    "damageType": "Magic",
+    "element": "Dark",
+    "placementType": "Ground",
+    "hitsSoaring": true,
+    "roles": ["DPS", "Support"],
+    "tags": ["Summon", "Dark", "Magic"],
+    "isSummon": true,
+    "baseDamage": 78000,
+    "baseSpa": 5.2,
+    "baseRange": 42,
+    "placementLimit": 3,
+    "upgradeCost": 79000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 18,
+    "rampMaxMultiplier": 1.25,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Призыватель с тегом Summon — получает двойную синергию в 6-акк пати: Elfy + 6x Chuuni (+300% Magic) И 8x Zombie (+200% Summons).",
+    "hiddenMechanics": [
+      "Тег Summon позволяет складывать бафф 8x Zombie (+200%) с Magic-баффами (Elfy + Chuuni).",
+      "Призыв теней разгоняет DPS на +25% за 18 секунд боя."
+    ],
+    "weaknesses": [
+      "В соло без Zombie и Chuuni заметно уступает профильным Magic-дамагерам."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "must_unique",
+      "reason": "В пати с 8x Zombie и 6x Chuuni его базовый урон умножается в разы, а Unique (cap 3 -> 1) даёт +48% DPS и экономит бюджет."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 1,
+      "lastVerifiedAt": "2026-12-01T12:00:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "L_jWHffIx5E",
+        "title": "Shadow Sorcerer + 8x Zombie + 6x Chuuni 6-Account Summon Scaling",
+        "channel": "Tower Runners AA",
+        "timestamp": "05:12",
+        "timestampSeconds": 312,
+        "url": "https://www.youtube.com/watch?v=L_jWHffIx5E&t=312s",
+        "claim": "78,000 raw DMG, 5.2 SPA, cap 3, подтверждён тег Summon под 8x Zombie.",
+        "conditions": "Max upgrade, No Buffs -> then 8x Zombie toggle",
+        "publishedAt": "2026-12-01T10:00:00Z",
+        "confidence": 0.9
+      }
+    ]
+  },
+  {
+    "id": "phoenix-marco",
+    "name": "Phoenix (Marco)",
+    "alias": "Marco",
+    "rarity": "Mythic",
+    "update": "Update 20.4",
+    "damageType": "Magic",
+    "element": "Fire",
+    "placementType": "Hill",
+    "hitsSoaring": true,
+    "roles": ["Support"],
+    "tags": ["Fire", "Burn", "Buffer", "Healer"],
+    "isSummon": false,
+    "baseDamage": 34000,
+    "baseSpa": 5.5,
+    "baseRange": 44,
+    "placementLimit": 3,
+    "upgradeCost": 52000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "Burn",
+      "multiplier": 0.4,
+      "durationSec": 8,
+      "stacks": false,
+      "maxStacks": 1
+    },
+    "passiveSummary": "Ключевой саппорт огненной меты: даёт +300% к Burn-урону всей команде (включая Burn, скопированный Nezuko из Bleed).",
+    "hiddenMechanics": [
+      "Бафф +300% Burn работает глобально по радиусу и не требует высокого личного урона Marco.",
+      "Снимает станы с союзников в радиусе."
+    ],
+    "weaknesses": [
+      "Низкий собственный DPS — слот держится строго ради баффа Burn и клинса."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "do_not_unique",
+      "reason": "Чистый саппорт: бафф +300% Burn не скейлится от Unique. Лучше оставить Golden/Celestial или вообще не тратить рероллы."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 1,
+      "lastVerifiedAt": "2026-11-27T14:30:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "fJ9rUzIMcZQ",
+        "title": "Explosion Mage Fixed SPA Proof & Marco +300% Burn Test",
+        "channel": "AA Meta Lab",
+        "timestamp": "06:05",
+        "timestampSeconds": 365,
+        "url": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ&t=365s",
+        "claim": "Подтверждён +300% Burn бафф (x4 Burn DoT) и статы 34,000 DMG / 5.5 SPA.",
+        "conditions": "Max upgrade, No Trait, tested with Burn units",
+        "publishedAt": "2026-11-28T19:00:00Z",
+        "confidence": 0.93
+      }
+    ]
+  },
+  {
+    "id": "fishi-obsession",
+    "name": "Fishi (Obsession)",
+    "alias": "Fishi",
+    "rarity": "Secret",
+    "update": "Update 21.5",
+    "damageType": "Magic",
+    "element": "Aqua",
+    "placementType": "Hybrid",
+    "hitsSoaring": true,
+    "roles": ["DPS", "Boss Killer"],
+    "tags": ["Aqua", "Magic", "Hybrid", "Meta"],
+    "isSummon": false,
+    "baseDamage": 124000,
+    "baseSpa": 5.0,
+    "baseRange": 48,
+    "placementLimit": 3,
+    "upgradeCost": 98000,
+    "baseCritChance": 0.1,
+    "critMultiplier": 1.55,
+    "fixedSpa": false,
+    "rampUpSec": 12,
+    "rampMaxMultiplier": 1.2,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Топовый Aqua/Magic DPS обновления 21.5: получает +50% от Water Goddess, +100% от Elfy и до +300% от 6x Chuuni.",
+    "hiddenMechanics": [
+      "Hybrid-постановка + Soaring позволяют закрывать любую линию.",
+      "В пати с Water Goddess (+50% Aqua) и 6x Chuuni обгоняет большинство Magic-юнитов."
+    ],
+    "weaknesses": [
+      "Конфликт данных в последнем патче: в вики указано 132,000 DMG, но на видео-тесте зафиксировано 124,000 DMG без реликвий."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "must_unique",
+      "reason": "Кап 3 -> 1 с x4 DMG и 0.9x SPA в связке с Aqua/Magic баффами делает её одним из лучших носителей Unique в Update 21.5."
+    },
+    "verification": {
+      "status": "conflict",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-12-06T08:10:00Z",
+      "conflictNote": "Wiki указывает 132,000 DMG, но свежее видео от 06.12 показывает 124,000 DMG без реликвий. В расчётах используется подтверждённое видео-значение (124,000)."
+    },
+    "proofs": [
+      {
+        "videoId": "eY52Zsg-KVI",
+        "title": "Fishi (Obsession) Raw Stats Check — Wiki Was Wrong?!",
+        "channel": "AA Skeptic",
+        "timestamp": "02:44",
+        "timestampSeconds": 164,
+        "url": "https://www.youtube.com/watch?v=eY52Zsg-KVI&t=164s",
+        "claim": "124,000 DMG (не 132k!), 5.0 SPA, 48 Range, Hybrid, Aqua element.",
+        "conditions": "Max upgrade, Relics removed, No Buffs, No Trait",
+        "publishedAt": "2026-12-06T07:45:00Z",
+        "confidence": 0.89
+      }
+    ]
+  },
+  {
+    "id": "lovey-mitsuri",
+    "name": "Lovey (Mitsuri)",
+    "alias": "Mitsuri",
+    "rarity": "Mythic",
+    "update": "Update 21",
+    "damageType": "Physical",
+    "element": "Physical",
+    "placementType": "Ground",
+    "hitsSoaring": false,
+    "roles": ["DPS"],
+    "tags": ["Physical", "Crit", "FullAoE"],
+    "isSummon": false,
+    "baseDamage": 92000,
+    "baseSpa": 4.8,
+    "baseRange": 40,
+    "placementLimit": 3,
+    "upgradeCost": 76000,
+    "baseCritChance": 0.25,
+    "critMultiplier": 1.8,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Physical Full-AoE дамагер с высоким базовым критом (25%, x1.8). Сильно раскрывается с Hakari (+50% Crit), Commander и Switchblade.",
+    "hiddenMechanics": [
+      "В пати с Hakari шанс крита достигает 75% (85% с Divine) при множителе x1.8.",
+      "Полное AoE на финальных апгрейдах стабильно зачищает пачки на земле."
+    ],
+    "weaknesses": [
+      "Не атакует Soaring-цели.",
+      "Без Hakari и Switchblade проигрывает Magic-композициям через Chuuni."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "situational",
+      "reason": "Кап 3 -> 1 даёт +48% DPS на Unique, но из-за отсутствия Soaring приоритет Unique ниже, чем у Elyssia/Fishi/Enel."
+    },
+    "verification": {
+      "status": "wiki_only",
+      "videoCount": 0,
+      "lastVerifiedAt": "2026-11-30T10:00:00Z"
+    },
+    "proofs": []
+  },
+  {
+    "id": "demon-girl-nezuko",
+    "name": "Demon Girl (Nezuko)",
+    "alias": "Nezuko",
+    "rarity": "Mythic",
+    "update": "Update 20",
+    "damageType": "Magic",
+    "element": "Fire",
+    "placementType": "Ground",
+    "hitsSoaring": false,
+    "roles": ["Support", "DPS"],
+    "tags": ["Fire", "Burn", "BleedSynergy", "Buffer"],
+    "isSummon": false,
+    "baseDamage": 58000,
+    "baseSpa": 5.0,
+    "baseRange": 34,
+    "placementLimit": 3,
+    "upgradeCost": 61000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "Burn",
+      "multiplier": 0.5,
+      "durationSec": 8,
+      "stacks": false,
+      "maxStacks": 1
+    },
+    "passiveSummary": "Копирует 100% урона Bleed в дополнительный Burn — ядро комбо Bloodcry + Bleed DPS + Nezuko + Marco (+300% Burn).",
+    "hiddenMechanics": [
+      "Копирование Bleed -> Burn срабатывает от усиленного Bloodcry кровотечения и затем баффается Marco (+300% Burn).",
+      "Одной копии достаточно для поддержания механики в 6-акк пати."
+    ],
+    "weaknesses": [
+      "Не бьёт Soaring и имеет короткий радиус (34)."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "do_not_unique",
+      "reason": "Используется ради копирования Bleed в Burn — механика не зависит от Unique."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 1,
+      "lastVerifiedAt": "2026-12-03T09:15:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "3JZ_D3ELwOQ",
+        "title": "Misty (Muichiro) Bleed + Nezuko + Bloodcry Full Breakdown",
+        "channel": "Slayer Stats AA",
+        "timestamp": "08:22",
+        "timestampSeconds": 502,
+        "url": "https://www.youtube.com/watch?v=3JZ_D3ELwOQ&t=502s",
+        "claim": "Nezuko копирует 100% Bleed в Burn, который масштабируется от Marco (+300%).",
+        "conditions": "6-account Bleed/Burn test",
+        "publishedAt": "2026-12-02T20:00:00Z",
+        "confidence": 0.94
+      }
+    ]
+  },
+  {
+    "id": "flutter-shinobu",
+    "name": "Flutter (Final Sting / Shinobu)",
+    "alias": "Shinobu",
+    "rarity": "Secret",
+    "update": "Update 21",
+    "damageType": "Physical",
+    "element": "Nature",
+    "placementType": "Ground",
+    "hitsSoaring": true,
+    "roles": ["Boss Killer"],
+    "tags": ["Poison", "LongDoT", "BossKiller", "Physical"],
+    "isSummon": false,
+    "baseDamage": 42000,
+    "baseSpa": 6.0,
+    "baseRange": 38,
+    "placementLimit": 3,
+    "upgradeCost": 84000,
+    "baseCritChance": 0.1,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "Poison",
+      "multiplier": 6.0,
+      "durationSec": 60,
+      "stacks": true,
+      "maxStacks": null
+    },
+    "passiveSummary": "Накладывает смертельный яд (600% базового удара) за 60 секунд! На стоячем боссе выдаёт колоссальный пиковый DPS, но на быстрых волнах крайне слаба.",
+    "hiddenMechanics": [
+      "Ловушка 60-секундного DoT: в первые 15 секунд реализуется лишь малая часть яда, поэтому Реальный DPS (15с) в разы ниже Пикового DPS (60с+).",
+      "На стакающемся боссе в Порталах/Рейдах (60+ сек) яд от нескольких ударов складывается и выходит на полную мощность."
+    ],
+    "weaknesses": [
+      "Ужасна для зачистки волн и спидранов — враги доходят до базы раньше, чем протикает 60-секундный яд.",
+      "Кликбейтные витрины показывают только 60-секундный манекен, завышая реальную пользу в 3–4 раза."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "situational",
+      "reason": "Крутить Unique ТОЛЬКО под долгих стоячих боссов (60+ сек). Для волн и башни Unique на Flutter — пустая трата рероллов."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-12-04T21:10:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "oHg5SJYRHA0",
+        "title": "Why Flutter (Shinobu) 60s Poison DPS Is A Trap On Waves",
+        "channel": "AA Skeptic",
+        "timestamp": "04:10",
+        "timestampSeconds": 250,
+        "url": "https://www.youtube.com/watch?v=oHg5SJYRHA0&t=250s",
+        "claim": "42,000 direct hit, 6.0 SPA, 600% Poison over 60 seconds. За 15 сек успевает протикать менее 20% номинального DoT.",
+        "conditions": "Max upgrade, No Trait, No Buffs, 15s vs 60s dummy timer",
+        "publishedAt": "2026-12-04T20:00:00Z",
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "id": "snow-reaper-rukia",
+    "name": "Snow Reaper (Rukia)",
+    "alias": "Rukia",
+    "rarity": "Mythic",
+    "update": "Update 20.4",
+    "damageType": "Magic",
+    "element": "Ice",
+    "placementType": "Ground",
+    "hitsSoaring": true,
+    "roles": ["Support", "Wave Skipper"],
+    "tags": ["Ice", "Freeze", "Slow", "CC"],
+    "isSummon": false,
+    "baseDamage": 51000,
+    "baseSpa": 6.2,
+    "baseRange": 42,
+    "placementLimit": 3,
+    "upgradeCost": 58000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Массовая заморозка и замедление по наземным и Soaring-целям. Покупает время для Flutter и Megumin на волнах.",
+    "hiddenMechanics": [
+      "Контроль волн (Freeze) не зависит от личного урона, но зависит от количества копий для перекрытия таймингов заморозки."
+    ],
+    "weaknesses": [
+      "Unique сбрасывает лимит с 3 до 1 — вы теряете возможность делать перма-фриз цепочкой из 3 копий!"
+    ],
+    "uniqueVerdict": {
+      "recommendation": "do_not_unique",
+      "reason": "Unique ломает цепочку заморозки (3 копии -> 1). Оставляйте 3 копии с Celestial/Divine для уменьшения SPA."
+    },
+    "verification": {
+      "status": "wiki_only",
+      "videoCount": 0,
+      "lastVerifiedAt": "2026-11-25T10:00:00Z"
+    },
+    "proofs": []
+  },
+  {
+    "id": "zombie-risen",
+    "name": "Zombie (Risen)",
+    "alias": "Zombie",
+    "rarity": "Mythic",
+    "update": "Update 21.5",
+    "damageType": "Physical",
+    "element": "Dark",
+    "placementType": "Ground",
+    "hitsSoaring": false,
+    "roles": ["Support"],
+    "tags": ["Summon", "Buffer", "Stacking"],
+    "isSummon": true,
+    "baseDamage": 24000,
+    "baseSpa": 5.5,
+    "baseRange": 32,
+    "placementLimit": 4,
+    "upgradeCost": 34000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Каждая копия на карте даёт +25% к урону Summon-юнитов (кап 8 копий в пати = +200% Summons).",
+    "hiddenMechanics": [
+      "Лимит 4 на одного игрока — в 6-акк пати достаточно 2 игроков по 4 копии, чтобы закрыть кап 8x (+200% Summons).",
+      "Сам Zombie имеет тег Summon, но используется исключительно как стак-баффер."
+    ],
+    "weaknesses": [
+      "Unique режет постановку с 4 до 1 — вы теряете 3 стака (+75% Summons) на аккаунте!"
+    ],
+    "uniqueVerdict": {
+      "recommendation": "do_not_unique",
+      "reason": "КАТЕГОРИЧЕСКИ НЕ крутить Unique: потеря стаков (+25% за копию) разрушает бафф-кап 8x (+200% Summons)."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 1,
+      "lastVerifiedAt": "2026-12-01T12:00:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "L_jWHffIx5E",
+        "title": "Shadow Sorcerer + 8x Zombie + 6x Chuuni 6-Account Summon Scaling",
+        "channel": "Tower Runners AA",
+        "timestamp": "01:40",
+        "timestampSeconds": 100,
+        "url": "https://www.youtube.com/watch?v=L_jWHffIx5E&t=100s",
+        "claim": "+25% Summon DMG за копию, жёсткий кап +200% на 8 копиях.",
+        "conditions": "Tested 1 to 10 copies across 3 accounts",
+        "publishedAt": "2026-12-01T10:00:00Z",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "chuuni-delusion",
+    "name": "Chuuni (Delusion)",
+    "alias": "Chuuni",
+    "rarity": "Mythic",
+    "update": "Update 21",
+    "damageType": "Magic",
+    "element": "Dark",
+    "placementType": "Ground",
+    "hitsSoaring": true,
+    "roles": ["Support"],
+    "tags": ["Magic", "Buffer", "Stacking"],
+    "isSummon": false,
+    "baseDamage": 29000,
+    "baseSpa": 5.8,
+    "baseRange": 38,
+    "placementLimit": 6,
+    "upgradeCost": 39000,
+    "baseCritChance": 0.05,
+    "critMultiplier": 1.5,
+    "fixedSpa": false,
+    "rampUpSec": 0,
+    "rampMaxMultiplier": 1.0,
+    "uniqueHiddenDmgBonus": 0.0,
+    "dot": {
+      "type": "None",
+      "multiplier": 0,
+      "durationSec": 0,
+      "stacks": false,
+      "maxStacks": null
+    },
+    "passiveSummary": "Обязательный Magic-баффер: каждая копия даёт +50% Magic DMG (жёсткий кап 6 копий = +300% Magic DMG).",
+    "hiddenMechanics": [
+      "Один аккаунт может поставить все 6 копий и в одиночку закрыть кап +300% Magic для всех 6 аккаунтов в пати!",
+      "На Unique теряет 5 копий и превращается в бесполезный +50% бафф вместо +300%."
+    ],
+    "weaknesses": [
+      "Потеря стаков при Unique делает этот трейт худшим возможным исходом для Chuuni."
+    ],
+    "uniqueVerdict": {
+      "recommendation": "do_not_unique",
+      "reason": "КАТЕГОРИЧЕСКИ НЕ крутить Unique: 6 копий (+300% Magic) превращаются в 1 копию (+50% Magic) — минус 250% баффа команде."
+    },
+    "verification": {
+      "status": "verified_video",
+      "videoCount": 2,
+      "lastVerifiedAt": "2026-12-05T18:30:00Z"
+    },
+    "proofs": [
+      {
+        "videoId": "L_jWHffIx5E",
+        "title": "Shadow Sorcerer + 8x Zombie + 6x Chuuni 6-Account Summon Scaling",
+        "channel": "Tower Runners AA",
+        "timestamp": "03:05",
+        "timestampSeconds": 185,
+        "url": "https://www.youtube.com/watch?v=L_jWHffIx5E&t=185s",
+        "claim": "+50% Magic за копию, кап +300% на 6 копиях. 7-я копия не добавляет урона.",
+        "conditions": "Tested 1 to 8 copies in 6-account lobby",
+        "publishedAt": "2026-12-01T10:00:00Z",
+        "confidence": 0.98
+      }
+    ]
+  }
+]

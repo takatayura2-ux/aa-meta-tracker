@@ -1,0 +1,46 @@
+{
+  "description": "Белый список проверенных YouTube-каналов по Anime Adventures (бесплатные RSS-ленты без yt-dlp).",
+  "keywords": [
+    "showcase",
+    "unique",
+    "tier list",
+    "update",
+    "nerf",
+    "buff",
+    "tournament",
+    "value",
+    "meta"
+  ],
+  "channels": [
+    {
+      "name": "MrRhino",
+      "channel_id": "UCb6ctAU26we4FyeTwDr8suQ",
+      "enabled": true,
+      "notes": "Anime Adventures showcases, tier lists & meta analysis"
+    },
+    {
+      "name": "BigfootRBLX",
+      "channel_id": "UCGhNh6XB92S_54HV1gENaHA",
+      "enabled": true,
+      "notes": "Anime Adventures unit showcases & update breakdowns"
+    },
+    {
+      "name": "JimsterATD",
+      "channel_id": "UCoXoqJl3u3fMwqlzyTYy6Yw",
+      "enabled": true,
+      "notes": "Anime Adventures showcases & Unique tests"
+    },
+    {
+      "name": "BloxBox Gaming",
+      "channel_id": "UCU1IDFM0eQostnY4gDKiGYQ",
+      "enabled": true,
+      "notes": "Anime Adventures update coverage & showcases"
+    },
+    {
+      "name": "MoffuGrooves",
+      "channel_id": "UCFZajgpxLd4_fs89enURgmQ",
+      "enabled": true,
+      "notes": "Anime Adventures showcases & meta tests"
+    }
+  ]
+}

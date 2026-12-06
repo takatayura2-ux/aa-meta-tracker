@@ -1,0 +1,53 @@
+[
+  {
+    "id": "alert-20261206-fishi-conflict",
+    "createdAt": "2026-12-06T08:10:00Z",
+    "severity": "conflict",
+    "category": "conflict",
+    "unitId": "fishi-obsession",
+    "unitName": "Fishi (Obsession)",
+    "sourceUrl": "https://www.youtube.com/watch?v=eY52Zsg-KVI&t=164s",
+    "title": "Расхождение Wiki vs Видео: Fishi (Obsession) baseDamage",
+    "details": "В Wiki указано 132,000 DMG, но на свежем тесте без реликвий (02:44) в UI игры видно 124,000 DMG (-6.1%). Применён приоритет свежего видео-пруфа, выставлен статус conflict.",
+    "reasoning": "Агент-скептик проверил экипировку в кадре — реликвия снята, баффы выключены. Вероятно, в Wiki попало значение с +6% реликвией.",
+    "resolved": false
+  },
+  {
+    "id": "alert-20261205-enel-guardrail",
+    "createdAt": "2026-12-05T23:00:00Z",
+    "severity": "blocked",
+    "category": "guardrail",
+    "unitId": "sky-god-enel",
+    "unitName": "Sky God (Rumble / Enel)",
+    "sourceUrl": "https://www.youtube.com/watch?v=xYzFakeClick1",
+    "title": "Guardrail ЗАБЛОКИРОВАЛ скачок урона +247% для Sky God",
+    "details": "Попытка перезаписать baseDamage с 118,000 на 410,000 отклонена: изменение превышает порог 40%, отсутствует patchChange ('buff'|'nerf'|'rework') и confidence = 0.42 (< 0.8).",
+    "reasoning": "В ролике автор тестировал юнита под Griffith + Elfy + 6x Chuuni и назвал это 'базовым уроном' в кликбейт-заголовке. База защищена от поломки.",
+    "resolved": true
+  },
+  {
+    "id": "alert-20261205-enel-value-spike",
+    "createdAt": "2026-12-05T12:00:00Z",
+    "severity": "warning",
+    "category": "value_spike",
+    "unitId": "sky-god-enel",
+    "unitName": "Sky God (Rumble / Enel)",
+    "title": "Рост Value +20.2% за 14 дней на фоне тизера Update 22",
+    "details": "Value вырос с 4,450 до 5,350, Demand достиг 10/10. Причина — анонс нового Storm-саппорта.",
+    "reasoning": "Исторический срез из values_history.json подтверждает устойчивый восходящий тренд без размытия предложения.",
+    "resolved": false
+  },
+  {
+    "id": "alert-20261204-flutter-dot",
+    "createdAt": "2026-12-04T21:10:00Z",
+    "severity": "info",
+    "category": "patch_update",
+    "unitId": "flutter-shinobu",
+    "unitName": "Flutter (Final Sting / Shinobu)",
+    "sourceUrl": "https://www.youtube.com/watch?v=oHg5SJYRHA0&t=250s",
+    "title": "Подтверждён 60-секундный цикл яда Flutter (Final Sting)",
+    "details": "Таймкод 04:10 подтвердил 600% Poison DoT за 60 сек. Калькулятор корректно разделяет 15-секундный волновой DPS и 60-секундный пик на боссе.",
+    "reasoning": "Предотвращает завышенную оценку юнита на быстрых волнах.",
+    "resolved": true
+  }
+]

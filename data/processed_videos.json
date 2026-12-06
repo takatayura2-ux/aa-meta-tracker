@@ -1,0 +1,80 @@
+[
+  {
+    "videoId": "eY52Zsg-KVI",
+    "title": "Fishi (Obsession) Raw Stats Check — Wiki Was Wrong?!",
+    "channel": "AA Skeptic",
+    "channelId": "UC_AA_SKEPTIC_DEMO",
+    "url": "https://www.youtube.com/watch?v=eY52Zsg-KVI",
+    "publishedAt": "2026-12-06T07:45:00Z",
+    "processedAt": "2026-12-06T08:10:00Z",
+    "status": "conflict",
+    "unitsTouched": ["fishi-obsession"],
+    "summary": "Обнаружено расхождение с Wiki: на экране без реликвий у Fishi 124,000 DMG (против 132,000 в старой записи). Значение обновлено по видео, выставлен флаг conflict.",
+    "changes": [
+      "fishi-obsession.baseDamage: 132000 -> 124000 (confidence: 0.89, таймкод 02:44)",
+      "fishi-obsession.verification.status: wiki_only -> conflict"
+    ]
+  },
+  {
+    "videoId": "xYzFakeClick1",
+    "title": "NEW BROKEN 1,000,000 DMG SKY GOD SECRET BUFF?! INSANE!!",
+    "channel": "Hype Clickbait AA",
+    "channelId": "UC_DEMO_TEST_BLOCK",
+    "url": "https://www.youtube.com/watch?v=xYzFakeClick1",
+    "publishedAt": "2026-12-05T22:10:00Z",
+    "processedAt": "2026-12-05T23:00:00Z",
+    "status": "blocked",
+    "unitsTouched": ["sky-god-enel"],
+    "summary": "Валидатор guardrails.py заблокировал запись: попытка изменить baseDamage Sky God со 118,000 до 410,000 (+247%) без флага patchChange и при confidence 0.42 (в кадре были активны Griffith + Elfy + 6x Chuuni).",
+    "changes": []
+  },
+  {
+    "videoId": "9bZkp7q19f0",
+    "title": "6-Account Party Test: Elyssia Abyssal vs Update 21.5 Tournament Boss",
+    "channel": "Tower Runners AA",
+    "channelId": "UC_TOWER_RUNNERS_DEMO",
+    "url": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+    "publishedAt": "2026-12-05T18:00:00Z",
+    "processedAt": "2026-12-05T18:30:00Z",
+    "status": "applied",
+    "unitsTouched": ["elyssia-abyssal", "chuuni-delusion"],
+    "summary": "Подтверждён скрытый +15% скейл Abyssal Marks на Unique у Elyssia и жёсткий кап +300% Magic на 6 копиях Chuuni.",
+    "changes": [
+      "elyssia-abyssal.uniqueHiddenDmgBonus: подтверждено 0.15 (07:15)",
+      "elyssia-abyssal.verification.videoCount: 2 -> 3"
+    ]
+  },
+  {
+    "videoId": "oHg5SJYRHA0",
+    "title": "Why Flutter (Shinobu) 60s Poison DPS Is A Trap On Waves",
+    "channel": "AA Skeptic",
+    "channelId": "UC_AA_SKEPTIC_DEMO",
+    "url": "https://www.youtube.com/watch?v=oHg5SJYRHA0",
+    "publishedAt": "2026-12-04T20:00:00Z",
+    "processedAt": "2026-12-04T21:10:00Z",
+    "status": "applied",
+    "unitsTouched": ["flutter-shinobu"],
+    "summary": "Подтверждены базовые статы Flutter (42k DMG, 6.0 SPA) и длительность яда 60 секунд. Добавлено предупреждение о ловушке 15s vs 60s DPS.",
+    "changes": [
+      "flutter-shinobu.dot.durationSec: 60 (подтверждено на 04:10)",
+      "flutter-shinobu.weaknesses: добавлено предупреждение о 60s DoT"
+    ]
+  },
+  {
+    "videoId": "L_jWHffIx5E",
+    "title": "Shadow Sorcerer + 8x Zombie + 6x Chuuni 6-Account Summon Scaling",
+    "channel": "Tower Runners AA",
+    "channelId": "UC_TOWER_RUNNERS_DEMO",
+    "url": "https://www.youtube.com/watch?v=L_jWHffIx5E",
+    "publishedAt": "2026-12-01T10:00:00Z",
+    "processedAt": "2026-12-01T12:00:00Z",
+    "status": "applied",
+    "unitsTouched": ["shadow-sorcerer-megumi", "zombie-risen", "chuuni-delusion"],
+    "summary": "Проверены капы стаков 8x Zombie (+200% Summons) и 6x Chuuni (+300% Magic) в лобби на 6 аккаунтов.",
+    "changes": [
+      "zombie-risen: подтверждён кап 8 копий (+200% Summons)",
+      "chuuni-delusion: подтверждён кап 6 копий (+300% Magic)",
+      "shadow-sorcerer-megumi.isSummon: подтверждено true"
+    ]
+  }
+]
